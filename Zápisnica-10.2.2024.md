@@ -1,15 +1,17 @@
-Názov stretnutia: Stretnutie so zadávateľom za účelom projektu Dátum: 2.10.2024 
+Názov stretnutia: Stretnutie so zadávateľom za účelom projektu 
+
+Dátum: 2.10.2024 
 
 Čas: 10:30 
 
-miesto: Fakulta matematiky, fyziky a informatiky, F2 188 
+miesto: Fakulta matematiky, fyziky a informatiky, F2-188 
 
 Účastníci: Liliana Hodoňová, Tomáš Magula, Jakub Šmihuľa, Lukáš Podskalka, Peter Varga, Peter Červenec 
 
 Agenda: 
 
 - Oboznámenie sa s problematikou projektu 
-- Zapožičianie kamery a projektora 
+- Zapožičanie kamery a projektora 
 
 Zhrnutie stretnutia: 
 
