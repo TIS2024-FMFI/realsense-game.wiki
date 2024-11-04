@@ -22,7 +22,7 @@ Zapisovateľ: Lukáš Podskalka
 	- kontakt: robert.pleska@kvant.sk
 - aj 2d aj 3d verziu by chceli (ak by nám to pomohlo (asi nie(ale chceli by to)))4
 
-#Ďalšie kroky
+# Ďalšie kroky
 - Nahrať kódy na git - (Šmihuľa)
 - Pokračovať v odlaďovaní aplikácie na snímanie pohybu lopty (Magula)
 - Prerobenie návrhu používateľského rozhrania podľa nových požiadaviek zadavateľa (Hodoňová)
