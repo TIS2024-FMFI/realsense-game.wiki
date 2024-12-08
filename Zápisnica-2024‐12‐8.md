@@ -27,5 +27,5 @@ Zapisovateľ: Liliana Hodoňová
 Hra je dokončená v každej časti, časti treba spojiť a do konca týždňa otestovať podľa testovacích scénarov
 
 # Ďalšie kroky:
--prepojenie scén konfigurácie so scénou hry (Hodoňová, Podskalka)
+- prepojenie scén konfigurácie so scénou hry (Hodoňová, Podskalka)
 - Spojenie dát z c++ s webom a testovanie(Magula,Šmihuľa)
